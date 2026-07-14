@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Lê Quỳnh Trâm - Chuyên Viên CSKH</title>
+    <style>
+        /* ==========================================
+           GIAO DIỆN THEME MINIMAL CHUYÊN NGHIỆP
+           ========================================== */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 50px 20px;
+            display: flex;
+            justify-content: center;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        .cv-card {
+            background: #ffffff;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            border-radius: 8px;
+            padding: 40px;
+        }
+
+        /* Header gồm Ảnh và Tên nằm ngang hàng */
+        .cv-header {
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 25px;
+            margin-bottom: 30px;
+        }
+
+        .avatar-frame {
+            width: 130px;
+            height: 130px;
+            border-radius: 8px;
+            border: 2px solid #e2e8f0;
+            overflow: hidden;
+            margin-right: 30px;
+            flex-shrink: 0;
+            background: #f7fafc;
+        }
+
+        .avatar-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .header-info h1 {
+            font-size: 28px;
+            color: #2c3e50;
+            margin: 0 0 5px 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .header-info .job-title-tag {
+            font-size: 14px;
+            font-weight: 600;
+            color: #3498db;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 15px;
+        }
+
+        /* Chia bố cục 2 cột bên dưới */
+        .cv-body {
+            display: flex;
+            gap: 40px;
+        }
+
+        .col-left {
+            width: 35%;
+            border-right: 1px solid #e2e8f0;
+            padding-right: 20px;
+        }
+
+        .col-right {
+            width: 65%;
+        }
+
+        /* Định dạng các mục lớn */
+        .section-title {
+            font-size: 16px;
+            color: #2c3e50;
+            text-transform: uppercase;
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 15px;
+            letter-spacing: 0.5px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 30px;
+            height: 3px;
+            background-color: #3498db;
+            margin-top: 5px;
+        }
+
+        .info-list, .skill-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 30px 0;
+        }
+
+        .info-list li, .skill-list li {
+            font-size: 14px;
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        .info-list li strong {
+            color: #4a5568;
+        }
+
+        /* Phần kinh nghiệm và học văn */
+        .block-item {
+            margin-bottom: 25px;
+        }
+
+        .block-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .block-title {
+            font-weight: bold;
+            font-size: 15px;
+            color: #2c3e50;
+        }
+
+        .block-subtitle {
+            font-style: italic;
+            font-size: 13.5px;
+            color: #4a5568;
+            margin: 0 0 8px 0;
+        }
+
+        .block-time {
+            font-size: 12.5px;
+            color: #a0aec0;
+            font-weight: 500;
+        }
+
+        .content-list {
+            padding-left: 18px;
+            margin: 0;
+        }
+
+        .content-list li {
+            font-size: 14px;
+            margin-bottom: 8px;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-card">
+        
+        <!-- PHẦN HEADER: ẢNH & TÊN -->
+        <div class="cv-header">
+            <div class="avatar-frame">
+                <img src="Quỳnh Trâm.jpg" alt="Lê Quỳnh Trâm" onerror="this.src='Quỳnh Trâm.png'; this.onerror=function(){this.src='https://via.placeholder.com/130?text=Quynh+Tram'}">
+            </div>
+            <div class="header-info">
+                <h1>Lê Quỳnh Trâm</h1>
+                <div class="job-title-tag">Chuyên Viên Chăm Sóc Khách Hàng</div>
+            </div>
+        </div>
+
+        <!-- PHẦN THÂN CV -->
+        <div class="cv-body">
+            
+            <!-- CỘT TRÁI: THÔNG TIN & KỸ NĂNG -->
+            <div class="col-left">
+                <h3 class="section-title">Thông tin cá nhân</h3>
+                <ul class="info-list">
+                    <li><strong>Ngày sinh:</strong> 27/02/2012</li>
+                    <li><strong>Điện thoại:</strong> 034 664 1378</li>
+                    <li><strong>Email:</strong> tram456852@gmail.com</li>
+                    <li><strong>Địa chỉ:</strong> Nhà Bè, TP. Hồ Chí Minh</li>
+                </ul>
+
+                <h3 class="section-title">Kỹ năng</h3>
+                <ul class="skill-list">
+                    <li>✓ Tư vấn & CSKH chuyên sâu</li>
+                    <li>✓ Trực hotline & Tiếp nhận bảo hành</li>
+                    <li>✓ Xử lý khiếu nại & Thuyết phục</li>
+                    <li>✓ Kiểm tra hóa đơn & Check bill</li>
+                    <li>✓ Giao tiếp trực tiếp tự nhiên</li>
+                    <li>✓ Chịu áp lực tốt (Mega sale/KPI)</li>
+                </ul>
+
+                <h3 class="section-title">Ngôn ngữ</h3>
+                <ul class="skill-list">
+                    <li>• <strong>Tiếng Anh:</strong> Thành thạo (Tốt nghiệp chuyên ngành Ngôn ngữ Anh)</li>
+                </ul>
+            </div>
+
+            <!-- CỘT PHẢI: MỤC TIÊU, KINH NGHIỆM, HỌC VẤN -->
+            <div class="col-right">
+                
+                <h3 class="section-title">Mục tiêu nghề nghiệp</h3>
+                <div class="block-item" style="text-align: justify; font-size: 14px;">
+                    Với nền tảng tốt nghiệp chuyên ngành Ngôn ngữ Anh phối hợp cùng kinh nghiệm trực hotline, tiếp nhận thông tin bảo hành và giải quyết khiếu nại tại môi trường chuyên nghiệp, tôi tự tin mang lại trải nghiệm dịch vụ chu đáo nhất cho khách hàng. Tôi mong muốn ứng tuyển vị trí Chuyên viên CSKH để áp dụng khả năng giao tiếp tự nhiên, tư duy giải quyết vấn đề linh hoạt, hỗ trợ xử lý dứt điểm các khiếu nại/đánh giá tiêu cực và đồng hành cùng sự phát triển của công ty.
+                </div>
+
+                <h3 class="section-title">Kinh nghiệm làm việc</h3>
+                <div class="block-item">
+                    <div class="block-header">
+                        <span class="block-title">Chuyên Viên Chăm Sóc Khách Hàng & Xử Lý Khiếu Nại</span>
+                        <span class="block-time">03/2026 - 07/2026</span>
+                    </div>
+                    <p class="block-subtitle">Công ty TNHH ASAMA Việt Nam</p>
+                    <ul class="content-list">
+                        <li><strong>Tiếp nhận thông tin đa nguồn:</strong> Trực hotline hệ thống, tiếp nhận thông tin yêu cầu bảo hành, hỗ trợ check bill (kiểm tra hóa đơn) và phân loại xử lý khiếu nại của khách hàng kịp thời.</li>
+                        <li><strong>Chăm sóc khách hàng chủ động:</strong> Thực hiện trung bình trên <strong>150 cuộc gọi/tháng</strong> để thăm hỏi, lắng nghe phản hồi về trải nghiệm sử dụng ghế massage và hỗ trợ giải đáp thắc mắc về kỹ thuật.</li>
+                        <li><strong>Giải quyết khiếu nại:</strong> Khéo léo thuyết phục và xử lý thành công các trường hợp khách hàng không hài lòng về sản phẩm hoặc dịch vụ; chuyển đổi trải nghiệm tiêu cực thành tích cực nhằm giữ chân khách hàng.</li>
+                        <li><strong>Hỗ trợ doanh số:</strong> Tận dụng kỹ năng giao tiếp tự nhiên trong quá trình tư vấn để khai thác thêm nhu cầu từ khách hàng cũ, chốt thành công từ 1 - 2 đơn hàng giá trị cao mỗi tháng.</li>
+                    </ul>
+                </div>
+
+                <h3 class="section-title">Học vấn</h3>
+                <div class="block-item">
+                    <div class="block-header">
+                        <span class="block-title">Đại học Công nghiệp Thành phố Hồ Chí Minh (IUH)</span>
+                        <span class="block-time">Đã tốt nghiệp</span>
+                    </div>
+                    <p class="block-subtitle">Cử nhân ngành Ngôn ngữ Anh</p>
+                    <ul class="content-list">
+                        <li>Tối ưu khả năng sử dụng ngôn từ linh hoạt, khéo léo trong giao tiếp trực tiếp văn minh, lịch sự với khách hàng.</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
